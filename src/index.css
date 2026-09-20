@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 15% 96%;
+    --foreground: 162 40% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 162 40% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 162 40% 12%;
+
+    --primary: 162 60% 14%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-light: 153 55% 24%;
+    --primary-dark: 162 70% 10%;
+
+    --secondary: 74 85% 68%;
+    --secondary-foreground: 162 60% 14%;
+
+    --muted: 60 10% 92%;
+    --muted-foreground: 162 20% 35%;
+
+    --accent: 74 85% 68%;
+    --accent-foreground: 162 60% 14%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 162 20% 88%;
+    --input: 162 20% 88%;
+    --ring: 162 60% 14%;
+
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    background-color: #F8F8F3;
+    color: #122820;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-feature-settings: "kern" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+}
+
+@layer utilities {
+  .badge-highlight {
+    background-color: #d4f268;
+    color: #0e382c;
+    padding: 0.2rem 0.75rem;
+    border-radius: 0.5rem;
+    display: inline-block;
+  }
+
+  .badge-highlight-dark {
+    background-color: #1c4d38;
+    color: #4ade80;
+    padding: 0.2rem 0.75rem;
+    border-radius: 0.5rem;
+    display: inline-block;
+  }
+}
